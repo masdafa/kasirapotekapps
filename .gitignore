@@ -1,0 +1,49 @@
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Database
+*.db
+*.sqlite
+
+# Logs & temp
+*.log
+build_out.txt
+emoji_check.txt
+emoji_lines.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+.factorypath
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+apache-maven-3.9.6/
+maven.zip
+
+# Test/temp scripts
+TestIcon.java
+TestIcon.class
+TestIcon2.java
+fix_icons.py
